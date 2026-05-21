@@ -21,4 +21,4 @@ gas-scripts/
 
 ## GitHub へのプッシュ
 
-GitHubにプッシュする際は、必ず **[GIT_RULES.md](../GIT_RULES.md)** を参照してルールに従うこと。
+GitHubにプッシュする際は、必ず **[GIT_RULES.md](GIT_RULES.md)** を参照してルールに従うこと。
